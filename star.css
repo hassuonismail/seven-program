@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+img{
+    max-width: 100%;
+    height: auto;
+}
+*{
+    margin:0;
+    padding:2.5px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family:Arial;
+}
+.navigation{
+    display: flex;
+    font-weight: bold;
+}
+.navigation{
+    list-style-type:none;
+    justify-content: space-between;
+}
+.navigation a{
+    text-decoration: none;
+    font-weight: bold;
+    color:rgba(0, 0, 0, 0.749);
+}
+.navigation img{
+    width:4rem;
+    height:4rem;
+}
+.Ul{
+    display: flex;
+    align-items: center;
+}
+.Ul li{
+    padding-left:1.2rem;
+}
+.signinbutton{
+    width:4.7rem;
+    height:2.1rem;
+    border-radius:1rem;
+    background-color:white;
+    font-weight: bold;
+    transition:0.2s;
+}
+.signinbutton:hover{
+    opacity:70%;
+    cursor: pointer;
+}
+.logo{
+    width:rem;
+    height:4rem;
+}
+.login{
+    width:6.7rem;
+    height:2.1rem;
+    border-radius:1rem;
+    background-color:black;
+    color:white;
+    font-weight: bold;
+    border:none;
+}
+.login:hover{
+    opacity:70%;
+    cursor: pointer;
+}
+.firstsection{
+    background-color:#00754A;
+    text-align: center;
+    padding:1rem;
+    color:white;
+}
+.firsth2{
+    font-size: large;
+}
+.firstpar{
+    font-size: medium;
+} 
+.secondsection {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: antiquewhite;
+    padding: 5rem;
+    min-height: 34rem;
+    gap: 2rem; 
+}
+.sectontwocon {
+    display: flex; 
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+}
+
+.sectontwocon h1 {
+    font-size: 2.5rem; 
+    color: rgba(71, 71, 0, 0.8);
+}
+
+.sectontwocon h2 {
+    color: rgba(139, 69, 19, 0.9);
+}
+.sectontwocon p {
+    color: rgba(42, 42, 0, 0.9);
+    line-height: 1.6;
+}
+.secondsection a {
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    background-color: #00754A;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.5rem;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.secondsection a:hover {
+    background-color: #005f3a;
+    transform: scale(1.05);
+}
+
+.heroimg {
+    width: 350px;
+    height: auto;
+    border-radius: 1rem;
+}
+.thirdsection{
+    text-align: center;
+    background-color: rgba(250, 235, 215, 0.205);
+}
+.sectionthreecon{
+    display: flex;
+    justify-content: space-between;
+}
+.workpar p{
+    width:17rem;
+}
+.sectionfour{
+    background-color: rgba(250, 235, 215, 0.205);
+}
+.setionfourtitle{
+    text-align: center;
+}
+.rewarded{
+    width: 24rem;
+    background-color: #005f3a;
+    color: white;
+    padding:2rem;
+    border-radius:2rem;
+    line-height: 2.3;
+    height:33rem;
+    flex-direction: column;
+    display: flex;
+}
+.rewarded2{
+    width: 24rem;
+    background-color: rgba(155, 111, 0, 0.603);
+    color: black;
+    padding:2rem;
+    border-radius:2rem;
+    line-height: 2.3;
+    height:33rem;
+    flex-direction: column;
+}
+.rewarded3{
+    width: 24rem;
+    background-color: black;
+    color: white;
+    padding:2rem;
+    border-radius:2rem;
+    line-height: 2.3;
+    height:33rem;
+    flex-direction: column;
+}
+.listcon{
+    display: flex;
+    width:auto;
+    gap:2rem;
+}
+.titleofall{
+    text-align: center;
+}
+.fivecon {
+    text-align: center;
+    padding: 2rem;
+    display: flex;
+    gap:2rem;
+}
+
+.sectionfivecon {
+    background-color: antiquewhite;
+    width: 25rem;
+    margin: 2rem auto; /* يخليها بالنص */
+    padding: 1rem;
+    border-radius: 2rem;
+    flex-direction: column;
+}
+
+.sectionfivecon img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.sectionfivecon p {
+    margin: 1rem 0;
+}
+.sectionfivetitle{
+    text-align: center;
+}
+.sectionfivecon a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background-color:#005f3a;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sectionfivecon a:hover{
+    opacity:80%;
+}
+.sectionsix {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 3rem 2rem;
+    flex-wrap: wrap; 
+    background-color: antiquewhite;
+    border-radius:2rem;
+}
+.heroSectionsix img {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+}
+.sectionsix-content {
+    max-width: 500px;
+}
+.sectionsix-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+.sectionsix-content a {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #00754a;
+    text-decoration: none;
+    font-weight: bold;
+}
+.sectionsix-container {
+    display: flex;
+    gap: 2rem;
+}
+.sectionsiximg {
+    text-align: center;
+    width: 120px;
+}
+.sectionsiximg img {
+    width: 50px;
+    margin-bottom: 10px;
+}
+.sectionsiximg p {
+    font-size: 0.9rem;
+}
+.sectionseven{
+    text-align: center;
+    padding:5rem;
+}
+.sevencon a{
+    color: #005f3a;
+    cursor: pointer;
+    font-size: medium;
+}
+.sevencon p{
+    font-size: medium;
+}
+.sectioneight{
+    text-align: center;
+    background-color:rgba(250, 235, 215, 0.74);
+    display: flex;
+    padding:5rem;
+    justify-content: space-between;
+}
+.leftconegiht img{
+    width:12rem;
+}
+.leftconegiht p{
+    text-align: center;
+}
+.imgeight img{
+    width:28rem;
+}
+/* 📱 Mobile (أقل من 768px) */
+@media (max-width: 768px) {
+
+    
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .Ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    
+    .secondsection {
+        flex-direction: column;
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .heroimg {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    
+    .sectionthreecon {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    
+    .listcon {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rewarded,
+    .rewarded2,
+    .rewarded3 {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .fivecon {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sectionfivecon {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .sectionsix {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sectionsix-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sectioneight {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .imgeight img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .leftconegiht img {
+        width: 8rem;
+    }
+}
